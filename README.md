@@ -35,7 +35,7 @@ Powered by **Google Gemini-2.5-flash API**.
 
 1.  **Clone the repository**
     ```bash
-    git clone [https://github.com/V1adL/ai-translator.git](https://github.com/V1adL/ai-translator.git)
+    git clone https://github.com/V1adL/ai-translator.git
     cd ai-translator
     ```
 
